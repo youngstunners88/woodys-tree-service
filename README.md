@@ -1,2 +1,4 @@
-# woodys-tree-service
-Website for Woody's Tree Service - Professional services
+# Woody's Tree Service
+**Specialty:** Tree services
+
+Professional tree care and maintenance.
